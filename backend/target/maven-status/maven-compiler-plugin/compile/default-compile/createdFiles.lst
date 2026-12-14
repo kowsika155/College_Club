@@ -1,0 +1,16 @@
+com\example\club\security\JwtFilter.class
+com\example\club\dto\LoginRequest.class
+com\example\club\service\ClubService.class
+com\example\club\controller\ClubController.class
+com\example\club\model\Club.class
+com\example\club\repository\AppUserRepository.class
+com\example\club\security\SecurityConfig.class
+com\example\club\dto\AuthResponse.class
+com\example\club\controller\AuthController.class
+com\example\club\dto\RegisterRequest.class
+com\example\club\repository\ClubRepository.class
+com\example\club\security\JwtUtil.class
+com\example\club\model\AppUser.class
+com\example\club\CollegeClubApplication.class
+com\example\club\config\AdminSeeder.class
+com\example\club\service\CustomUserDetailsService.class
